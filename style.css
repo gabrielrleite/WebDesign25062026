@@ -1,0 +1,35 @@
+/* Seletor de elemento */
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: rgb(240,240,240);
+    margin: 20px;
+}
+
+h1{
+    color: #003366;
+}
+
+p{
+    color: #333333;
+}
+
+/* Seletor por ID */
+
+#banner{
+    background-color: #0055aa;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+/* Seletor por Classe */
+
+.texto-branco{
+    background-color: #666666;
+    color: white;
+    padding: 15px;
+    border: 1px solid black;
+    margin-bottom: 10px;
+}
